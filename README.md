@@ -2,6 +2,8 @@
 
 A modern, clean dashboard you can use as a starter for your own projects.
 
+**Live repo:** https://github.com/v3xcon-dotcom/dashboard-template
+
 ## What's Included
 
 - **Sidebar navigation** with icons and hover states
@@ -20,11 +22,10 @@ A modern, clean dashboard you can use as a starter for your own projects.
 ## How to Sell This
 
 ### Option 1: Gumroad (Quickest)
-1. Push this to GitHub (create free repo)
-2. Go to Gumroad → "Create product"
-3. Upload the files
-4. Set price: $5–$19
-5. Add screenshots/GIFs showing it in action
+1. Go to Gumroad → "Create product"
+2. Upload the files
+3. Set price: $5–$19
+4. Add screenshots/GIFs showing it in action
 
 ### Option 2: Templates Marketplaces
 - CodeCanyon
@@ -44,7 +45,10 @@ Easiest wins:
 - Add/remove stat cards (copy/paste the `.stat-card` div)
 
 ## Next Steps
-- Fork this repo
 - Add your domain/branding
 - Add a few more features (more charts, etc.)
 - Create screenshots with this as a background
+- Enable GitHub Pages for a live demo
+
+## License
+MIT — free to use, modify, and sell.
