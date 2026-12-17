@@ -50,5 +50,9 @@ Easiest wins:
 - Create screenshots with this as a background
 - Enable GitHub Pages for a live demo
 
+## Buy the Template
+
+[Buy this template on Gumroad](https://v3xcon.gumroad.com/l/twnwfq)
+
 ## License
 MIT — free to use, modify, and sell.
